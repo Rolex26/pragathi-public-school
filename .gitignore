@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Local AI / Editor / Test scratch files
+.agents/
+.vscode/
+.idea/
+mcp-test/
+
+# Environment & Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Logs & Backups
+*.log
+*.bak
+*.zip
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
